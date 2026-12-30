@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+foundation/
+foundation_hist/
+live_state/
+state/
+outbox/
+config/hsm.yaml
+.DS_Store
+raw/
+replay/
+.coverage
